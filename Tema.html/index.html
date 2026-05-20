@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>MyBook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<div class="navbar">
+    <div class="nav-left">MyBook</div>
+
+    <div class="nav-center">
+        <input type="text" placeholder=" 🤔 Caută...">
+    </div>
+
+    <div class="nav-right">
+        🏠 👥 💬
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" class="nav-profile">
+    </div>
+</div>
+
+<div class="main">
+
+    <div class="sidebar">
+        <p><a href="profil.html">👤 Profil</a></p>
+        <p>👥 Prieteni</p>
+        <p>💬 Mesaje</p>
+        <hr>
+
+<p>📅 Evenimente</p>
+<p>🎮 Jocuri</p>
+<p>🛒 Marketplace</p>
+<p>👥 Grupuri</p>
+
+<div class="ad">
+
+    <a href="audi.html">
+
+        <img src="images/r8-3.jpg" alt="Audi">
+
+        <p>🔥 Audi 2024</p>
+
+    </a>
+
+</div>
+
+</div>
+   
+   <div class="feed">
+
+    
+    <div class="stories">
+        <div class="story">+</div>
+        <img src="https://randomuser.me/api/portraits/men/1.jpg">
+        <img src="https://randomuser.me/api/portraits/women/2.jpg">
+        <img src="https://randomuser.me/api/portraits/men/3.jpg">
+    </div>
+
+        
+        <div class="composer">
+
+  <div class="create-post">
+
+    <input type="text" placeholder="Ce ai în minte?">
+    <button>Postează</button>
+
+  </div>
+
+  <div class="post-buttons">
+
+    <div>📷 Foto</div>
+    <div>🎥 Video</div>
+    <div>😊 Stare</div>
+    <div>📍 Locație</div>
+
+  </div>
+
+</div>
+<div class="post">
+
+    <div class="post-header">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" class="profile-pic">
+
+        <div>
+            <h4>Ray</h4>
+            <span>• acum 1h</span>
+        </div>
+    </div>
+
+    <p>Prima mea postare 🔥</p>
+
+    <img src="https://picsum.photos/id/1015/600/350">
+   
+    <div class="post-actions">
+                <div class="reactions">
+    👍 ❤️ 😂 😮
+    <span>Ray și alți 24</span>
+</div>
+    <input type="text" placeholder=" 🗨️ Scrie un comentariu...">
+    <button>↪️ Share</button>
+</div>
+
+</div>
+        <div class="post">
+
+            <div class="post-header">
+                <img src="https://randomuser.me/api/portraits/men/45.jpg" class="profile-pic">
+
+                <div>
+                    <h4>Tony</h4>
+                    <span>• acum 3h</span>
+                </div>
+            </div>
+
+            <p>O zi bună tuturor!</p>
+
+            <img src="https://picsum.photos/id/1025/600/350">
+           
+            <div class="post-actions">
+              <div class="reactions">
+    👍 ❤️ 😂 😮
+    <span>Ray și alți 24</span>
+</div>
+    <input type="text" placeholder=" 🗨️ Scrie un comentariu...">
+    <button>↪️ Share</button>
+
+
+</div>    
+            </div>
+    </div>
+</div>
+
+<script>
+document.querySelectorAll('.like-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+        btn.classList.toggle('liked');
+        btn.textContent = btn.classList.contains('liked')
+            ? '❤️ Liked'
+            : '👍 Like';
+    });
+});
+</script>
+
+</body>
+</html>

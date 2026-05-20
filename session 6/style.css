@@ -1,0 +1,22 @@
+.my-div {
+    background-color: green;
+    /* Default display for div in block */
+    display: block;
+    width: 300px;
+    margin: 10px 0;
+    display: inline-block;
+}
+
+.my-span{
+    background-color: blue;
+    /* Default display for span in line */
+    display: inline;
+    width: 100px;
+    height: 100px;
+    margin: 20px 10px;
+    display: inline-block;
+}
+
+*{
+    box-sizing: border-box;
+}

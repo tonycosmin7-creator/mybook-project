@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>Manual HTML & CSS COMPLET</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #eef1f5;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    h2 {
+      border-bottom: 2px solid blue;
+      padding-bottom: 5px;
+      margin-top: 30px;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 3px 6px;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Manual HTML & CSS (explicat simplu)</h1>
+
+<!-- HTML -->
+<h2>1. Ce este HTML</h2>
+<p>HTML = structura site-ului (scheletul)</p>
+<p>Tot ce vezi pe pagină este HTML</p>
+
+<!-- TAG -->
+<h2>2. Ce este un TAG</h2>
+<p>Un tag arată așa:</p>
+<code>&lt;p&gt;Text&lt;/p&gt;</code>
+
+<p>&lt;p&gt; = deschidere</p>
+<p>&lt;/p&gt; = închidere</p>
+
+---
+
+<h2>3. Cele mai importante tag-uri</h2>
+
+<p><b>&lt;h1&gt;</b> = titlu mare (folosești pentru titlul principal)</p>
+<p><b>&lt;h2&gt;</b> = subtitlu (secțiuni)</p>
+<p><b>&lt;p&gt;</b> = paragraf (text normal)</p>
+<p><b>&lt;div&gt;</b> = cutie pentru organizare</p>
+<p><b>&lt;span&gt;</b> = pentru bucăți mici de text</p>
+<p><b>&lt;strong&gt;</b> = text bold</p>
+
+---
+
+<h2>4. Când folosești fiecare</h2>
+
+<p>h1 → un singur titlu principal</p>
+<p>h2 → secțiuni (Profil, Experiență)</p>
+<p>p → text și descrieri</p>
+<p>div → organizare (layout)</p>
+
+---
+
+<h2>5. Ce este CLASS</h2>
+
+<p>Class = numele unui element</p>
+
+<code>&lt;div class="box"&gt;&lt;/div&gt;</code>
+
+<p>În CSS:</p>
+
+<code>.box { color: red; }</code>
+
+<p>👉 class = legătura dintre HTML și CSS</p>
+
+---
+
+<h2>6. Ce este CSS</h2>
+
+<p>CSS = cum arată pagina</p>
+
+<code>p { color: red; }</code>
+
+<p>👉 schimbă designul</p>
+
+---
+
+<h2>7. Box Model (FOARTE IMPORTANT)</h2>
+
+<p>Fiecare element este o cutie</p>
+
+<p><b>width</b> = lățime</p>
+<p><b>padding</b> = spațiu interior</p>
+<p><b>margin</b> = spațiu exterior</p>
+
+---
+
+<h2>8. Diferența IMPORTANTĂ</h2>
+
+<p>padding = spațiu în interior</p>
+<p>margin = spațiu în exterior</p>
+
+---
+
+<h2>9. box-sizing: border-box</h2>
+
+<p>Face ca dimensiunea să NU mai crească din cauza paddingului</p>
+
+<code>* { box-sizing: border-box; }</code>
+
+<p>👉 folosești MEREU asta</p>
+
+---
+
+<h2>10. Flexbox</h2>
+
+<p>display: flex pune elementele pe linie</p>
+
+<code>.container { display: flex; }</code>
+
+---
+
+<h2>11. Layout</h2>
+
+<p>Exemplu CV:</p>
+
+<code>
+.left { width: 30%; }<br>
+.right { width: 70%; }
+</code>
+
+---
+
+<h2>12. Culori</h2>
+
+<p>background = fundal</p>
+<p>color = text</p>
+
+---
+
+<h2>13. Design modern</h2>
+
+<p>box-shadow = umbră</p>
+<p>border-radius = colțuri rotunjite</p>
+
+---
+
+<h2>14. Text</h2>
+
+<p>font-size = mărime</p>
+<p>line-height = spațiu între rânduri</p>
+
+---
+
+<h2>15. Reguli de aur</h2>
+
+<p>HTML = STRUCTURĂ</p>
+<p>CSS = DESIGN</p>
+<p>Flex = POZIȚIE</p>
+<p>Width = DIMENSIUNE</p>
+
+---
+
+<h2>16. Greșeli frecvente</h2>
+
+<p>❌ uiți &gt;</p>
+<p>❌ nu închizi tag-uri</p>
+<p>❌ bagi CSS în HTML greșit</p>
+
+---
+
+<h2>17. Gândire corectă</h2>
+
+<p>NU memora cod</p>
+<p>Înțelege logica</p>
+
+<p>👉 vrei poziție → flex</p>
+<p>👉 vrei spațiu → padding / margin</p>
+<p>👉 vrei mărime → width</p>
+
+---
+
+<h2>FINAL</h2>
+
+<p>Dacă înțelegi tot aici → ești deja peste majoritatea începătorilor</p>
+
+</div>
+
+</body>
+</html>

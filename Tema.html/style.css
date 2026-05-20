@@ -1,0 +1,393 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f0f2f5;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-center input {
+    padding: 8px;
+    border-radius: 20px;
+    border: none;
+    background: #f0f2f5;
+}
+
+.nav-profile {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+/* LAYOUT */
+.main {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.sidebar {
+    width: 220px;
+    background: white;
+    padding: 15px;
+    height: 100vh;
+}
+
+.feed {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    flex: 1;
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* CREATE */
+.create-post {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* POST */
+.post input {
+    width: 70%;
+    padding: 10px 15px;
+    border-radius: 25px;
+    border: none;
+    background: #f0f2f5;
+    /* stil Facebook */
+    outline: none;
+    margin-top: 10px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.post img {
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* ACTIONS */
+.post-actions {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.post-actions button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.liked {
+    color: red;
+}
+
+/* AD */
+.ad img {
+    width: 50%;
+    border-radius: 10px;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.post {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: 0.2s;
+}
+
+.post:hover {
+    transform: translateY(-3px);
+}
+
+.post-actions button {
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.post-actions button:hover {
+    background: #f0f2f5;
+}
+
+.sidebar p {
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.sidebar p:hover {
+    background: #f0f2f5;
+}
+
+.nav-center input {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    background: #f0f2f5;
+}
+
+.post-header span {
+    color: gray;
+    font-size: 13px;
+}
+
+.feed {
+    max-width: 600px;
+    margin: auto;
+}
+
+.stories {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+    /* 🔥 le pune pe mijloc */
+}
+
+.stories img,
+.story {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.story {
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.reactions {
+    font-size: 14px;
+    margin-top: 10px;
+    color: #555;
+}
+
+.sidebar hr {
+    margin: 15px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+.car-card {
+    text-align: center;
+    padding: 15px;
+}
+
+.car-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.car-specs {
+    color: #555;
+    margin: 5px 0;
+}
+
+.car-price {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.buy-btn {
+    background: #1877f2;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.buy-btn:hover {
+    background: #145fd1;
+}
+
+.composer{
+    width: 620px;
+
+    margin: 20px auto;
+
+    background: white;
+
+    padding: 14px;
+
+    border-radius: 18px;
+}
+
+.create-post{
+    display: flex;
+
+    gap: 10px;
+
+    align-items: center;
+}
+
+.create-post input{
+    flex: 1;
+
+    padding: 12px 16px;
+
+    border: none;
+
+    outline: none;
+
+    background: #f0f2f5;
+
+    border-radius: 25px;
+
+    font-size: 14px;
+}
+
+.create-post button{
+    border: none;
+
+    padding: 10px 18px;
+
+    border-radius: 18px;
+
+    background: #1877f2;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+.post-buttons{
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-top: 12px;
+
+    border-top: 1px solid #eee;
+
+    padding-top: 10px;
+}
+
+.post-buttons div{
+    padding: 10px 18px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+}
+
+.post-buttons div:hover{
+    background: #f0f2f5;
+}
+
+
+
+
+.profile-page{
+    max-width: 900px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.profile-card,
+.info-card{
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.profile-card{
+    grid-column: 1 / 3;
+    text-align: center;
+}
+
+.profile-img{
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.bio{
+    color: #65676b;
+}
+
+.stats{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.stats div{
+    display: flex;
+    flex-direction: column;
+}
+
+.stats span{
+    color: #65676b;
+    font-size: 14px;
+}
+
+.info-card h3{
+    margin-bottom: 10px;
+}
+
+.info-card ul{
+    padding-left: 20px;
+}
+
+@media(max-width: 768px){
+    .profile-page{
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .profile-card{
+        grid-column: 1;
+    }
+}

@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef1f5;
+}
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  display: flex;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.left {
+  width: 30%;
+  background: #1e293b;
+  color: white;
+  padding: 20px;
+}
+.right {
+  width: 70%;
+  background: white;
+  padding: 25px;
+}
+h2 {
+  border-bottom: 2px solid #3b82f6;
+  padding-bottom: 5px;
+  margin-top: 20px;
+}
+p {
+  margin: 6px 0;
+}
+h1 {
+  margin-bottom: 10px;
+}
+.job {
+  margin-bottom: 20px;
+}
+.job {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
